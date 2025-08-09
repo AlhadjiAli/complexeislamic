@@ -1,3 +1,5 @@
+// page.tsx
+
 "use client"
 
 import type React from "react"
@@ -117,7 +119,8 @@ export default function LoginPage() {
                 </p>
               </div>
 
-              <div className="mt-6 p-4 bg-muted rounded-lg">
+              {/* Comptes de démonstration */}
+              {/* <div className="mt-6 p-4 bg-muted rounded-lg">
                 <p className="text-sm font-medium mb-2">Comptes de démonstration :</p>
                 <div className="space-y-1 text-xs text-muted-foreground">
                   <p>
@@ -130,7 +133,8 @@ export default function LoginPage() {
                     <strong>Élève:</strong> eleve@school.cm / eleve123
                   </p>
                 </div>
-              </div>
+              </div> */}
+              
             </CardContent>
           </Card>
         </div>
